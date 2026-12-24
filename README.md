@@ -31,3 +31,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\release.ps1 -Version vX.Y.
 ## 使用原則
 
 僅處理您擁有或已取得明確授權的檔案。請勿提交已還原的密碼、雜湊、工作階段紀錄、個人路徑或本機設定。
+
+## 授權
+
+[MIT](LICENSE)。程式會下載的 Hashcat 與 John the Ripper 各自適用原本的授權。
